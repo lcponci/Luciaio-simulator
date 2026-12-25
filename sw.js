@@ -1,13 +1,13 @@
 // Tiene una copia dell'app sul dispositivo. Sullo stesso indirizzo ci sono altre app: qui si toccano solo le copie «controluce-».
-const VERSIONE = 'controluce-2.1.0-622bee75';
+const VERSIONE = 'controluce-3.0.0-14445276';
 const FILE = [
  "./",
  "assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2",
  "assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2",
  "assets/barlow-latin-400-normal-qiz4-Cze.woff2",
  "assets/barlow-latin-600-normal-DILqtrty.woff2",
- "assets/index-BQZRKcEf.js",
- "assets/index-DtANN1uj.css",
+ "assets/index-CS3bnkEy.css",
+ "assets/index-NZBDuHyy.js",
  "assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2",
  "icone/icona-180.png",
  "icone/icona-192.png",
